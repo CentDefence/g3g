@@ -1,0 +1,7 @@
+{
+  "name": "englishinua-diary",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "preview": "node preview-server.js" },
+  "engines": { "node": ">=18" }
+}
